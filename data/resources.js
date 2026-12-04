@@ -37,7 +37,8 @@ window.UDR = {
    "place": "AL",
    "level": "K-12",
    "topics": [
-    "general"
+    "accountability & report cards",
+    "staffing & educators"
    ],
    "unit": "School; District; State",
    "access": "Open download",
@@ -64,7 +65,8 @@ window.UDR = {
    "place": "AK",
    "level": "K-12",
    "topics": [
-    "general"
+    "general",
+    "finance"
    ],
    "unit": "School; District; State",
    "access": "Open download",
@@ -140,7 +142,7 @@ window.UDR = {
    "name": "American Educator Panel Survey Data Portal",
    "link": "https://www.rand.org/education-employment-infrastructure/survey-panels/aep/access-data.html",
    "description": "Free, de-identified survey data of educators from RAND.",
-   "summary": "",
+   "summary": "RAND's surveys of US teachers and school leaders. De-identified public files (no geographic identifiers) need free registration on the RSP Data Portal; restricted files need an application and cost from $4,000 per file.",
    "geography": "US national",
    "place": "",
    "level": "K-12",
