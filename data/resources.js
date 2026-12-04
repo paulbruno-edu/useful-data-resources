@@ -1,6 +1,6 @@
 window.UDR = {
- "updated": "2026-11-16",
- "checked": "2026-11-03",
+ "updated": "2026-12-04",
+ "checked": "2026-12-04",
  "resources": [
   {
    "name": "Add Health",
@@ -3940,7 +3940,7 @@ window.UDR = {
   },
   {
    "name": "Oklahoma School Report Card Data Download",
-   "link": "https://oklaschools.com/download-data/",
+   "link": "https://oklaschools.com/data-download/",
    "description": "Downloadable datasets associated with school report cards.",
    "summary": "",
    "geography": "US state",
@@ -3954,7 +3954,7 @@ window.UDR = {
    "kind": "Dataset",
    "start": false,
    "status": "OK",
-   "checked": "2026-10-22",
+   "checked": "2026-12-04",
    "added": "",
    "levels": [
     "K-12"
