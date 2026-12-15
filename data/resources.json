@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04",
- "checked": "2026-12-04",
+ "updated": "2026-12-15",
+ "checked": "2026-12-15",
  "resources": [
   {
    "name": "Add Health",
@@ -6156,6 +6156,32 @@
    "units": [
     "District",
     "County or local"
+   ]
+  },
+  {
+   "name": "Survey of Consumer Finances (SCF)",
+   "link": "https://www.federalreserve.gov/econres/scfindex.htm",
+   "description": "",
+   "summary": "The Federal Reserve's survey of US families' balance sheets (income, assets, debts including student loans, and net worth), every three years since 1983, latest 2025. Full public files (SAS, Stata, ASCII) and a CSV summary extract download directly. Each family appears as five records (imputations), so standard errors need special handling.",
+   "geography": "US national",
+   "place": "",
+   "level": "General (not education-specific)",
+   "topics": [
+    "economics",
+    "surveys"
+   ],
+   "unit": "Individual",
+   "access": "Open download",
+   "kind": "Dataset",
+   "start": false,
+   "status": "OK",
+   "checked": "2026-12-15",
+   "added": "2026-12-15",
+   "levels": [
+    "General (not education-specific)"
+   ],
+   "units": [
+    "Individual"
    ]
   }
  ],
