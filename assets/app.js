@@ -29,6 +29,7 @@
   // When a source is renamed, map its old link ID to the new one so links shared before still work
   const SLUG_ALIASES = {
     'national-education-research-database-on-schools-nerd': 'national-education-resource-database-on-schools-nerd',
+    'bpcnet-statistics-and-data-hub': 'cra-cerp-data-visualization-dashboards',
   };
 
   const STATES = {
