@@ -406,7 +406,7 @@ window.UDR = {
    "name": "Base dos Dados",
    "link": "https://basedosdados.org/",
    "description": "Various. (Portuguese)",
-   "summary": "A Brazilian platform that collects and cleans public datasets, including education data, in one place. In Portuguese. Many tables are free through BigQuery, Python, or R; some downloads need the paid BD Pro plan. English version at data-basis.org.",
+   "summary": "A Brazilian platform that collects and cleans public datasets, including education data, in one place. Mainly in Portuguese. Many tables are free through BigQuery, Python, or R; some downloads need the paid BD Pro plan. English version at data-basis.org.",
    "geography": "International",
    "place": "Brazil",
    "level": "General (not education-specific)",
