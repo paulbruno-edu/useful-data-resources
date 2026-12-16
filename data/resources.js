@@ -328,7 +328,8 @@ window.UDR = {
    "place": "AZ",
    "level": "K-12",
    "topics": [
-    "general"
+    "achievement & assessment",
+    "enrollment & demographics"
    ],
    "unit": "School; District; County or local; State",
    "access": "Open download",
