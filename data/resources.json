@@ -511,11 +511,11 @@
   {
    "name": "CRA CERP Data Visualization Dashboards",
    "link": "https://cra.org/cerp/data-visualization-2/",
-   "description": "Interactive dashboards of computing and engineering degrees by institution, state, and nation (IPEDS, 2011-2024) and K-12 public school enrollment by state (CCD, 2013-2024), with downloadable tables.",
+   "description": "Interactive dashboards of computing and engineering degrees by institution, state, and nation (IPEDS, 2011-2024), with downloadable tables.",
    "summary": "",
    "geography": "US national",
    "place": "",
-   "level": "K-12; Postsecondary",
+   "level": "Postsecondary",
    "topics": [
     "postsecondary outcomes",
     "enrollment & demographics"
@@ -528,7 +528,6 @@
    "checked": "2026-10-22",
    "added": "",
    "levels": [
-    "K-12",
     "Postsecondary"
    ],
    "units": [
